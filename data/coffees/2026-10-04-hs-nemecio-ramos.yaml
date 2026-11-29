@@ -26,13 +26,13 @@ coffee_details:
   weight_g: 125
   form: Whole bean
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 3
+  fruitiness: 3
+  brightness: 3
+  overall: 3
 inventory:
-  status: active
-  status_date: 2026-11-17
+  status: finished
+  status_date: 2026-11-29
 personal_notes: null
 source_images:
   - images/coffees/2026-10-04-hs-nemecio-ramos/front.jpg
