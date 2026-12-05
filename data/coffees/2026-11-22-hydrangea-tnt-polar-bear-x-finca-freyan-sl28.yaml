@@ -1,0 +1,40 @@
+id: 2026-11-22-hydrangea-tnt-polar-bear-x-finca-freyan-sl28
+coffee:
+  name: TNT Polar Bear x Finca Freyan SL28
+  roaster: Hydrangea Coffee Roasters
+  roaster_location: null
+  # Roast date supplied by the user; not shown in the source photo.
+  roast_date: 2026-11-22
+origin:
+  country: Panama
+  region: Chiriquí
+  subregion: Boquete
+  producer: Yenitzin Aguilar
+  farm: Finca Freyan
+coffee_details:
+  varieties:
+    - SL28
+  process: Natural "Polar Bear"
+  roast_level: null
+  tasting_notes:
+    - Red Currant
+    - Plum
+    - Kyoho Grape
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: null
+  form: null
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-05
+personal_notes: null
+source_images:
+  - images/coffees/2026-11-22-hydrangea-tnt-polar-bear-x-finca-freyan-sl28/front.jpg
+record:
+  added_date: 2026-12-05
+  review_status: reviewed
