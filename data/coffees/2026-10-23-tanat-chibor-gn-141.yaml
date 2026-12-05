@@ -27,13 +27,13 @@ coffee_details:
   weight_g: 50
   form: null
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 3
+  fruitiness: 4
+  brightness: 4
+  overall: 4
 inventory:
-  status: active
-  status_date: 2026-12-03
+  status: finished
+  status_date: 2026-12-05
 personal_notes: null
 source_images:
   - images/coffees/2026-10-23-tanat-chibor-gn-141/front.jpg
