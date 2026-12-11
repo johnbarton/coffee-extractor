@@ -1,0 +1,40 @@
+id: 2026-11-26-sweetness-coffee-lab-guatemala-el-injerto-natural
+coffee:
+  name: Guatemala El Injerto Natural
+  roaster: Sweetness Coffee Lab
+  roaster_location: null
+  # Roast date supplied by the user.
+  roast_date: 2026-11-26
+origin:
+  country: Guatemala
+  region: Huehuetenango
+  subregion: null
+  producer: Arturo Aguirre
+  farm: El Injerto
+coffee_details:
+  varieties:
+    - Gesha
+  process: Dried on Cherry Natural
+  roast_level: null
+  tasting_notes:
+    - Jasmine
+    - Tropical Fruits
+    - Peach
+  elevation_m: 1800
+  elevation_m_range: null
+  weight_g: null
+  form: null
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-11
+personal_notes: null
+source_images:
+  - images/coffees/2026-11-26-sweetness-coffee-lab-guatemala-el-injerto-natural/front.jpg
+record:
+  added_date: 2026-12-11
+  review_status: reviewed

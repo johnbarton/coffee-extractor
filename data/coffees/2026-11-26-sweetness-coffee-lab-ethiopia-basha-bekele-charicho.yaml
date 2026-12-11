@@ -1,0 +1,42 @@
+id: 2026-11-26-sweetness-coffee-lab-ethiopia-basha-bekele-charicho
+coffee:
+  name: Ethiopia Basha Bekele Charicho
+  roaster: Sweetness Coffee Lab
+  roaster_location: null
+  # Roast date supplied by the user.
+  roast_date: 2026-11-26
+origin:
+  country: Ethiopia
+  region: Bensa
+  subregion: Murago
+  producer: Basha Bekele
+  farm: Charicho
+coffee_details:
+  varieties:
+    - "74112"
+    - "74158"
+    - "74165"
+  process: Natural
+  roast_level: null
+  tasting_notes:
+    - Rose
+    - Cherry
+    - Peach
+  elevation_m: 2490
+  elevation_m_range: null
+  weight_g: null
+  form: null
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-11
+personal_notes: null
+source_images:
+  - images/coffees/2026-11-26-sweetness-coffee-lab-ethiopia-basha-bekele-charicho/front.jpg
+record:
+  added_date: 2026-12-11
+  review_status: reviewed

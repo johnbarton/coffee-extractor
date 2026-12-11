@@ -1,0 +1,40 @@
+id: 2026-11-26-sweetness-coffee-lab-ethiopia-corso-bule-modified-honey
+coffee:
+  name: Ethiopia Corso Bule Modified Honey
+  roaster: Sweetness Coffee Lab
+  roaster_location: null
+  # Roast date supplied by the user.
+  roast_date: 2026-11-26
+origin:
+  country: Ethiopia
+  region: Gedeo
+  subregion: Gedeb
+  producer: SNAP Trading & Indurstry  # Apparent spelling on the bag.
+  farm: Corso Bule & Sike
+coffee_details:
+  varieties:
+    - Heirloom
+  process: Modified Honey
+  roast_level: null
+  tasting_notes:
+    - Jasmine
+    - Mangosteen
+    - Peach
+  elevation_m: 2410
+  elevation_m_range: null
+  weight_g: null
+  form: null
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-11
+personal_notes: null
+source_images:
+  - images/coffees/2026-11-26-sweetness-coffee-lab-ethiopia-corso-bule-modified-honey/front.jpg
+record:
+  added_date: 2026-12-11
+  review_status: reviewed
