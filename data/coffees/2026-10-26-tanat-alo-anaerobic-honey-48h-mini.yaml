@@ -27,10 +27,10 @@ coffee_details:
   weight_g: 100
   form: null
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 4
+  fruitiness: 3
+  brightness: 3
+  overall: 4
 inventory:
   status: active
   status_date: 2026-12-05
