@@ -1,0 +1,41 @@
+id: 2026-10-26-gout-co-finca-santa-teresa-geisha-washed
+# Advent calendar sample.
+coffee:
+  name: "Finca Santa Teresa Geisha Washed"
+  roaster: Goût & Co
+  roaster_location: null
+  roast_date: 2026-10-26
+origin:
+  country: Panama
+  region: Chiriquí
+  subregion: Santa Clara
+  producer: Juan Pablo Berard & Maria Luisa
+  farm: Finca Santa Teresa
+coffee_details:
+  varieties:
+    - Gesha
+  process: Washed
+  roast_level: null
+  tasting_notes:
+    - White Floral
+    - Lime
+    - Grapefruit
+    - Honey Yuzu Tea
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: null
+  form: Whole bean
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-12
+personal_notes: null
+source_images:
+  - images/coffees/2026-10-26-gout-co-finca-santa-teresa-geisha-washed/front.jpg
+record:
+  added_date: 2026-12-12
+  review_status: reviewed

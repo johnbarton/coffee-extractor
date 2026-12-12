@@ -1,0 +1,41 @@
+id: 2026-10-25-yelei-lab-los-lajones-bambu-natural-lot-8619
+# Advent calendar sample.
+coffee:
+  name: "Los Lajones Bambu Natural Lot 8619"
+  roaster: YELEI LAB
+  roaster_location: null
+  roast_date: 2026-10-25
+origin:
+  country: Panama
+  region: Chiriquí
+  subregion: Boquete
+  producer: Graciano Cruz
+  farm: null
+coffee_details:
+  varieties:
+    - Gesha
+  process: Natural
+  roast_level: null
+  tasting_notes:
+    - Orange Juice
+    - Strawberry
+    - Mangosteen Juice
+    - Musk Grape
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: null
+  form: Whole bean
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-12
+personal_notes: null
+source_images:
+  - images/coffees/2026-10-25-yelei-lab-los-lajones-bambu-natural-lot-8619/front.jpg
+record:
+  added_date: 2026-12-12
+  review_status: reviewed
