@@ -4,10 +4,10 @@ coffee:
   name: "Elida Green Tip Gesha DRD Washed 0903-230326"
   roaster: Terraform Coffee Roasters
   roaster_location: Shanghai
-  # Packet production date 2026/10/23. Does this also indicate the roast date?
-  roast_date: null
+  # User confirmed the packet date as the roast date and Panama as the origin.
+  roast_date: 2026-10-23
 origin:
-  country: null
+  country: Panama
   region: null
   subregion: null
   producer: Lamastus family (Wilford Lamastus Sr. and his son)
@@ -38,4 +38,4 @@ source_images:
   - images/coffees/2026-12-12-undated-terraform-elida-green-tip-gesha-drd-washed-0903-230326/packet-and-card.jpg
 record:
   added_date: 2026-12-12
-  review_status: needs_review
+  review_status: reviewed
