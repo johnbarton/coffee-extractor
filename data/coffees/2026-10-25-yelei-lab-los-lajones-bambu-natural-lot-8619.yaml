@@ -26,13 +26,13 @@ coffee_details:
   weight_g: null
   form: Whole bean
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 3
+  fruitiness: 5
+  brightness: 4
+  overall: 5
 inventory:
-  status: resting
-  status_date: 2026-12-12
+  status: finished
+  status_date: 2026-12-13
 personal_notes: null
 source_images:
   - images/coffees/2026-10-25-yelei-lab-los-lajones-bambu-natural-lot-8619/front.jpg
