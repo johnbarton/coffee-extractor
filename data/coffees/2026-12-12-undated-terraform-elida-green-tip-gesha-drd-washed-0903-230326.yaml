@@ -26,13 +26,13 @@ coffee_details:
   weight_g: 16
   form: Whole bean
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 3
+  fruitiness: 3
+  brightness: 3
+  overall: 3
 inventory:
-  status: resting
-  status_date: 2026-12-12
+  status: finished
+  status_date: 2026-12-13
 personal_notes: null
 source_images:
   - images/coffees/2026-12-12-undated-terraform-elida-green-tip-gesha-drd-washed-0903-230326/packet-and-card.jpg
