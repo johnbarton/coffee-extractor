@@ -26,14 +26,14 @@ coffee_details:
   weight_g: null
   form: null
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 3
+  fruitiness: 4
+  brightness: 3
+  overall: 4
 inventory:
-  status: active
-  status_date: 2026-11-21
-personal_notes: null
+  status: finished
+  status_date: 2026-12-15
+personal_notes: Best at the end at 64 days, 2.8 grind size and longer ratio
 source_images:
   - images/coffees/2026-10-12-apollon-s-gold-kotowa-duncan/front.jpg
   - images/coffees/2026-10-12-apollon-s-gold-kotowa-duncan/group-info-cards.jpg
