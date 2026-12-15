@@ -1,0 +1,40 @@
+id: 2026-11-21-love-letters-samson-zi-mossto-anaerobic-natural
+coffee:
+  name: Samson Zi Mossto Anaerobic Natural
+  roaster: Love Letters
+  roaster_location: null
+  # User confirmed the handwritten 11·21 as November 21, 2026.
+  roast_date: 2026-11-21
+origin:
+  country: Ethiopia
+  region: Sidama
+  subregion: null
+  producer: Samson Zi
+  farm: null
+coffee_details:
+  varieties:
+    - "74158"
+  process: Mossto Anaerobic Natural
+  roast_level: null
+  tasting_notes:
+    - Japanese Grape Candy
+    - Tuberose Florals
+    - Passionfruit
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: 120
+  form: Whole bean
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-15
+personal_notes: null
+source_images:
+  - images/coffees/2026-11-21-love-letters-samson-zi-mossto-anaerobic-natural/front.jpg
+record:
+  added_date: 2026-12-15
+  review_status: reviewed

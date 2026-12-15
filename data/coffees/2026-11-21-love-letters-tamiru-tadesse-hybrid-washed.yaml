@@ -1,0 +1,40 @@
+id: 2026-11-21-love-letters-tamiru-tadesse-hybrid-washed
+coffee:
+  name: Tamiru Tadesse Hybrid Washed
+  roaster: Love Letters
+  roaster_location: null
+  # User confirmed the handwritten 11·21 as November 21, 2026.
+  roast_date: 2026-11-21
+origin:
+  country: Ethiopia
+  region: Sidama
+  subregion: null
+  producer: Tamiru Tadesse
+  farm: null
+coffee_details:
+  varieties:
+    - "74158"
+  process: Hybrid Washed
+  roast_level: null
+  tasting_notes:
+    - Roses
+    - Pineapple
+    - Passionfruit Curd
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: 120
+  form: Whole bean
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-15
+personal_notes: null
+source_images:
+  - images/coffees/2026-11-21-love-letters-tamiru-tadesse-hybrid-washed/front.jpg
+record:
+  added_date: 2026-12-15
+  review_status: reviewed
