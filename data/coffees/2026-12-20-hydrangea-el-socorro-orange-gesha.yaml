@@ -1,0 +1,40 @@
+id: 2026-12-20-hydrangea-el-socorro-orange-gesha
+coffee:
+  name: El Socorro Orange Gesha
+  roaster: Hydrangea Coffee Roasters
+  roaster_location: null
+  # Roast date supplied by the user.
+  roast_date: 2026-12-20
+origin:
+  country: Guatemala
+  region: Palencia
+  subregion: null
+  producer: Juan Diego de la Cerda
+  farm: Finca El Socorro
+coffee_details:
+  varieties:
+    - Orange Gesha
+  process: Washed
+  roast_level: null
+  tasting_notes:
+    - Peach
+    - Mandarin
+    - Orange Blossom
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: null
+  form: null
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-23
+personal_notes: null
+source_images:
+  - images/coffees/2026-12-20-hydrangea-el-socorro-orange-gesha/front.jpg
+record:
+  added_date: 2026-12-23
+  review_status: reviewed

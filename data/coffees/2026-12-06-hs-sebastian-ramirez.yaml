@@ -1,0 +1,39 @@
+id: 2026-12-06-hs-sebastian-ramirez
+coffee:
+  name: Sebastián Ramírez
+  roaster: H&S Coffee Roasters
+  roaster_location: Laramie, Wyoming 82070
+  roast_date: 2026-12-06
+origin:
+  country: Colombia
+  region: Quindío
+  subregion: null
+  producer: Sebastián Ramírez
+  farm: El Placer
+coffee_details:
+  varieties:
+    - Pink Bourbon
+  process: Anaerobic Washed
+  roast_level: Ultralight
+  tasting_notes:
+    - Pink Lady Apple
+    - Blackberry
+    - Wildflower Honey
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: 125
+  form: Whole bean
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-23
+personal_notes: null
+source_images:
+  - images/coffees/2026-12-06-hs-sebastian-ramirez/front.jpg
+record:
+  added_date: 2026-12-23
+  review_status: reviewed

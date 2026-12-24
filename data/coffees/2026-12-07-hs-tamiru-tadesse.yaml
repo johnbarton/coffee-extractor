@@ -1,0 +1,39 @@
+id: 2026-12-07-hs-tamiru-tadesse
+coffee:
+  name: Tamiru Tadesse
+  roaster: H&S Coffee Roasters
+  roaster_location: Laramie, Wyoming 82070
+  roast_date: 2026-12-07
+origin:
+  country: Ethiopia
+  region: Bensa
+  subregion: null
+  producer: Alo Coffee
+  farm: null
+coffee_details:
+  varieties:
+    - "74158"
+  process: Washed
+  roast_level: Ultralight
+  tasting_notes:
+    - Honeysuckle
+    - Pluot
+    - Jasmine
+  elevation_m: null
+  elevation_m_range: null
+  weight_g: 250
+  form: Whole bean
+ratings:
+  florality: null
+  fruitiness: null
+  brightness: null
+  overall: null
+inventory:
+  status: resting
+  status_date: 2026-12-23
+personal_notes: null
+source_images:
+  - images/coffees/2026-12-07-hs-tamiru-tadesse/front.jpg
+record:
+  added_date: 2026-12-23
+  review_status: reviewed
