@@ -25,12 +25,12 @@ coffee_details:
   form: Whole bean
 ratings:
   florality: 4
-  fruitiness: 2
+  fruitiness: 3
   brightness: 2
   overall: 5
 inventory:
-  status: active
-  status_date: 2026-12-13
+  status: finished
+  status_date: 2026-12-25
 personal_notes: A weak 5 but unique for the “milk tea” texture. Berry notes emerge when pushed hard, but lower temperatures emphasize florals. All the way down to 1.8 on ZP6!
 source_images:
   - images/coffees/2026-10-27-hs-jailer-plazas/front.jpg
