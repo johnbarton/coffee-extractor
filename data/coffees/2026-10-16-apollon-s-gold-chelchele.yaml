@@ -27,13 +27,13 @@ coffee_details:
   weight_g: null
   form: null
 ratings:
-  florality: null
-  fruitiness: null
-  brightness: null
-  overall: null
+  florality: 2
+  fruitiness: 4
+  brightness: 3
+  overall: 3
 inventory:
-  status: active
-  status_date: 2026-12-17
+  status: finished
+  status_date: 2026-12-25
 personal_notes: null
 source_images:
   - images/coffees/2026-10-16-apollon-s-gold-chelchele/front.jpg
