@@ -29,8 +29,8 @@ ratings:
   brightness: null
   overall: null
 inventory:
-  status: resting
-  status_date: 2026-11-16
+  status: active
+  status_date: 2026-12-29
 personal_notes: null
 source_images:
   - images/coffees/2026-11-03-hs-kathima/front.jpg
